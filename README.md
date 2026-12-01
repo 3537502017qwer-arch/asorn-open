@@ -32,43 +32,14 @@
 
 ---
 
-### 创作
-
-一起欣赏下大家的创作吧（如果你愿意，可以联系我添加你的创作）：
-
-- [SCOTT-STUDIO](https://scott-studio.cn/)
-- [tutuzly](https://tutuzly.com/)
-- [Icnon](https://icnon.github.io/)
-- [Henry](https://henryblog.cn/)
-- [Jerry](https://lanxx.top/)
-- [Htm](http://htm.wang/)
-- [Taoqibao](https://www.liangwangan.top/)
-- [Ethan Zhi](https://ethanzhi.top/)
-- [NextEcho](https://nextecho.github.io/)
-- [limitlessjoy](http://limitlessjoy.cn/)
-- [Jiang](https://freedesignfreecreation.cn/)
-- [51921](https://51921.work/)
-- [Ethink](https://huaeyl.cn/)
-- [leonardo_zi](http://leonardozi4.cloud/)
-
----
-
 ### 联系我
 
 微信：
 
-邮箱
+邮箱：qwer23420101@outlook.com
 
 ---
 
 ### 致谢
 
-在这里，感谢我的好基友 [hmwl](https://github.com/hmwl) 所提供的技术支持！
 
-### 赞赏
-
-如果你愿意，可以请我喝杯咖啡吗？
-
-<img src="https://github.com/asorn/button-open/blob/ddb233f77c3541deda1d30457bb23e5325cbab2a/assets/alipay.png" alt="" width="256" height="320">
-
-<img src="https://github.com/asorn/button-open/blob/ddb233f77c3541deda1d30457bb23e5325cbab2a/assets/wechat-pay.png" alt="" width="256" height="320">
